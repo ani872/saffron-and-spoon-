@@ -1,0 +1,84 @@
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg:            #fff7f2;
+  --bg-sky:        #f5efff;
+  --bg-hero:       #fff1e8;
+  --surface:       rgba(255, 255, 255, 0.94);
+  --surface-solid: #ffffff;
+  --surface-soft:  #ffebe2;
+  --surface-tint:  #fff5f8;
+
+  --ink:           #23172b;
+  --ink-secondary: #53455e;
+  --ink-muted:     #81728c;
+
+  --border:        transparent;
+  --border-soft:   rgba(35, 23, 43, 0.07);
+
+  --accent:        #e63963;
+  --accent-2:      #f28529;
+  --accent-3:      #7c4dff;
+  --accent-hover:  #c9254e;
+  --accent-soft:   rgba(230, 57, 99, 0.12);
+  --accent-grad:   linear-gradient(135deg, #e63963 0%, #f28529 100%);
+
+  --radius-sm:     12px;
+  --radius-md:     18px;
+  --radius-lg:     24px;
+
+  --shadow-anime:  0 6px 22px rgba(35, 23, 43, 0.07);
+  --shadow-hover:  0 18px 38px rgba(230, 57, 99, 0.14), 0 8px 18px rgba(35, 23, 43, 0.07);
+  --shadow-sm:     0 4px 12px rgba(35, 23, 43, 0.07);
+  --shadow-lg:     0 30px 75px rgba(35, 23, 43, 0.22);
+
+  --font-display:  'Outfit', system-ui, sans-serif;
+  --font-sans:     'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  --ease:          cubic-bezier(0.22, 1, 0.36, 1);
+  --spring:        cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+html {
+  font-size: 17px;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(circle at 8% 12%, rgba(230, 57, 99, 0.09) 0%, transparent 36%),
+    radial-gradient(circle at 92% 10%, rgba(242, 133, 41, 0.11) 0%, transparent 36%),
+    radial-gradient(circle at 50% 80%, rgba(124, 77, 255, 0.05) 0%, transparent 45%);
+  color: var(--ink);
+  line-height: 1.65;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  font-family: inherit;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}

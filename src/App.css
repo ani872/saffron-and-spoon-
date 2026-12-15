@@ -1,0 +1,26 @@
+.main {
+  flex: 1;
+  padding: 36px 0 84px;
+}
+
+.container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.error-msg {
+  margin-bottom: 24px;
+  padding: 14px 18px;
+  border-radius: var(--radius-sm);
+  font-size: 0.94rem;
+  color: #991b1b;
+  background: #fef2f2;
+  border: 1px solid #f5c2c0;
+}
+
+@media (max-width: 540px) {
+  .container {
+    padding: 0 16px;
+  }
+}
